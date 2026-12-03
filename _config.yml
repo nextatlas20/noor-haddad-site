@@ -10,10 +10,10 @@
 ############################
 
 # Name of website
-title: My website
+title: Noor Haddad
 
 # Your name to show in the footer
-author: Some Person
+author: Noor Haddad
 
 ###############################################
 # --- List of links in the navigation bar --- #
@@ -41,7 +41,6 @@ round-avatar: true
 # then specify the following parameter
 #title-img: /path/to/image
 
-
 #####################################
 # --- Footer social media links --- #
 #####################################
@@ -50,17 +49,13 @@ round-avatar: true
 # You can change the order that they show up on the page by changing the order here.
 # Uncomment the links you want to show and add your information to each one.
 social-network-links:
-  email: "someone@example.com"
+  email: "noor@haddad.studio"
+  github: noorhaddad-design
+  linkedin: noor-haddad-design
+  twitter: noorhaddad_ds
   rss: true  # remove this line if you don't want to show an RSS link at the bottom
-  facebook: deanattali
-  github: daattali
-  twitter: daattali
-  patreon: DeanAttali
-  youtube: "@daattali"
-  whatsapp: 15551212
 #  medium: yourname
 #  reddit: yourname or r/yoursubreddit
-#  linkedin: daattali
 #  xing: yourname
 #  stackoverflow: "3943160/daattali"
 #  snapchat: deanat78
@@ -102,7 +97,7 @@ share-links-active:
 
 # How to display the link to your website in the footer
 # Remove this if you don't want a link in the footer
-url-pretty: "MyWebsite.com"
+url-pretty: "noorhaddad.studio"
 
 # Add the website title to the title of every page
 title-on-all-pages: true
@@ -196,7 +191,7 @@ footer-hover-col: "#0085A1"
 # --- Comments --- #
 ####################
 
-# To use Disqus comments, sign up to https://disqus.com and fill in your Disqus shortname (NOT the userid)
+# To use Disqus comments, sign up for https://disqus.com and fill in your Disqus shortname (NOT the userid)
 #disqus: ""
 
 # To use Facebook Comments, create a Facebook app and fill in the Facebook App ID
@@ -239,7 +234,7 @@ footer-hover-col: "#0085A1"
 #  repository: # GitHub username/repository eg. "daattali/beautiful-jekyll"
 #  repository-id: # ID of your repository, retrieve this info from https://giscus.app
 #  category: Announcements # Category name of your GitHub Discussion posts
-#  category-id: # ID of your category, retrieve this info from https://giscus.app
+#  category-id: # ID of the category, retrieve this info from https://giscus.app
 #  mapping: pathname
 #  reactions-enabled: 1
 #  emit-metadata: 0
@@ -302,4 +297,3 @@ plugins:
 
 # Beautiful Jekyll / Dean Attali
 # 2fc73a3a967e97599c9763d05e564189
-
