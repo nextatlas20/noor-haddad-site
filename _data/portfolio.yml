@@ -1,0 +1,61 @@
+designer:
+  name: Noor Haddad
+  role: Independent Data Visualization Designer
+  location: Lisbon, Portugal
+  email: noor@haddad.studio
+  github: noorhaddad-design
+  website: https://noorhaddad.studio
+skills:
+  - Accessibility (WCAG 2.2)
+  - Data Storytelling
+  - Data Visualization
+  - Figma
+  - JavaScript
+  - Mapbox GL JS
+  - Python
+  - Svelte
+projects:
+  - name: Atlas of Urban Heat
+    year: 2025
+    client: Lisbon City Lab
+    role: Lead designer
+    technologies:
+      - D3.js
+      - Mapbox GL JS
+      - Svelte
+  - name: Ferry Lines in Motion
+    year: 2024
+    client: Tagus Transit Authority
+    role: Data visualization consultant
+    technologies:
+      - D3.js
+      - Observable
+      - SVG
+  - name: Museum Visitor Flows
+    year: 2023
+    client: Gulbenkian Museum
+    role: Designer and developer
+    technologies:
+      - D3.js
+      - Svelte
+  - name: Water Quality Dashboard
+    year: 2023
+    client: Blue Rivers NGO
+    role: Lead designer
+    technologies:
+      - Figma
+      - Python
+      - Vega-Lite
+  - name: Census Story Maps
+    year: 2021
+    client: National Statistics Office
+    role: Cartographer
+    technologies:
+      - JavaScript
+      - Mapbox GL JS
+      - QGIS
+awards:
+  - name: Iberian Data Design Award
+    year: 2022
+  - name: Lisbon Creative Technology Grant
+    year: 2021
