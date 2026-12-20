@@ -1,16 +1,33 @@
 ---
 layout: page
 title: About me
-subtitle: Why you'd want to go on a date with me
 ---
 
-My name is Inigo Montoya. I have the following qualities:
+Noor Haddad is an independent data visualization designer who turns complex datasets into clear, accessible visual stories for newsrooms, museums and research teams.
 
-- I rock a great mustache
-- I'm extremely loyal to my family
+**Role:** Independent Data Visualization Designer
+**Location:** Lisbon, Portugal
 
-What else do you need?
+## Contact
 
-### My story
+- Email: noor@haddad.studio
+- Website: https://noorhaddad.studio
+- GitHub: [noorhaddad-design](https://github.com/noorhaddad-design)
+- LinkedIn: [noor-haddad-design](https://www.linkedin.com/in/noor-haddad-design)
+- Twitter: @noorhaddad_ds
 
-To be honest, I'm having some trouble remembering right now, so why don't you just watch [my movie](https://en.wikipedia.org/wiki/The_Princess_Bride_%28film%29) and it will answer **all** your questions.
+## Skills
+
+- Accessibility (WCAG 2.2)
+- Data Storytelling
+- Data Visualization
+- Figma
+- JavaScript
+- Mapbox GL JS
+- Python
+- Svelte
+
+## Awards
+
+- Iberian Data Design Award — 2022
+- Lisbon Creative Technology Grant — 2021
